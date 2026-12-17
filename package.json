@@ -1,0 +1,14 @@
+{
+  "name": "smart-workshop-platform",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace=apps/backend-api run start:dev",
+    "dev:web": "npm --workspace=apps/web-portal run dev",
+    "build:api": "npm --workspace=apps/backend-api run build",
+    "build:web": "npm --workspace=apps/web-portal run build"
+  }
+}
